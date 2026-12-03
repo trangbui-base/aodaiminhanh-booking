@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DPS.MEDIA × Áo dài Minh Anh — Mời hợp tác KOC 12/12 & Tết 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light;
+      --dps-blue: #0066ff;
+      --dps-blue-dark: #0052cc;
+      --dps-blue-soft: #eef4ff;
+      --dps-blue-border: #d0e1ff;
+      --ink: #111111;
+      --slate: #475569;
+      --muted: #64748b;
+      --surface: #f8fafc;
+      --card: #ffffff;
+      --border: #e2e8f0;
+      --success-bg: #ecfdf5;
+      --success-text: #065f46;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+      --shadow-md: 0 12px 32px rgba(0, 102, 255, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(0, 102, 255, 0.10), transparent 70%),
+        var(--surface);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Top Navbar */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .navbar-inner {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 12px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-logo {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+    .shop-logo {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      display: block;
+    }
+    .brand-text {
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+    }
+    .brand-text span {
+      color: var(--muted);
+      font-weight: 500;
+      margin: 0 4px;
+    }
+    .nav-pill {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--dps-blue);
+      background: var(--dps-blue-soft);
+      border: 1px solid var(--dps-blue-border);
+      padding: 5px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+    }
+
+    /* Editorial Hero */
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-md);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--dps-blue), #38bdf8);
+    }
+    .koc-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--dps-blue);
+      background: var(--dps-blue-soft);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .koc-badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--dps-blue);
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.25;
+      color: var(--ink);
+    }
+    .hero p {
+      margin: 0;
+      font-size: 15px;
+      color: var(--slate);
+    }
+
+    /* 3 Metric Highlights */
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+    .stat-val {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--dps-blue);
+      letter-spacing: -0.02em;
+      margin-bottom: 2px;
+    }
+    .stat-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--slate);
+    }
+
+    /* Section Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .section-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+    }
+    .section-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .policy-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 14.5px;
+      color: var(--slate);
+    }
+    .policy-list li {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+    .check-icon {
+      width: 20px;
+      height: 20px;
+      border-radius: 6px;
+      background: var(--dps-blue-soft);
+      color: var(--dps-blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .policy-list strong { color: var(--ink); }
+
+    /* Product Cards */
+    .product-list {
+      display: grid;
+      gap: 12px;
+    }
+    .product-card {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 12px;
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      background: #fff;
+      transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    .product-card:hover {
+      border-color: var(--dps-blue);
+      box-shadow: 0 6px 18px rgba(0, 102, 255, 0.08);
+      transform: translateY(-1px);
+    }
+    .product-thumb {
+      width: 88px;
+      height: 88px;
+      border-radius: 12px;
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+    .product-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .product-info h3 {
+      margin: 0 0 4px;
+      font-size: 14.5px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+    }
+    .product-info p {
+      margin: 0 0 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .price-badge {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #dc2626;
+      background: #fef2f2;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .sold-badge {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--dps-blue);
+      background: var(--dps-blue-soft);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .btn-shopee {
+      flex-shrink: 0;
+      text-decoration: none;
+      background: var(--dps-blue-soft);
+      color: var(--dps-blue);
+      border: 1px solid var(--dps-blue-border);
+      font-weight: 700;
+      font-size: 13px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .btn-shopee:hover {
+      background: var(--dps-blue);
+      color: #fff;
+      border-color: var(--dps-blue);
+    }
+
+    /* Segmented Tabs */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      padding: 5px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin-bottom: 18px;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      padding: 10px 8px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      color: var(--slate);
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--dps-blue);
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(0, 102, 255, 0.25);
+    }
+
+    .field { margin-bottom: 14px; }
+    .field label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .checks {
+      display: grid;
+      gap: 8px;
+      font-size: 13.5px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.15s ease;
+    }
+    .check-item:hover { border-color: var(--dps-blue); }
+    .check-item.disabled { opacity: 0.5; cursor: not-allowed; }
+    .check-item input { margin-top: 3px; accent-color: var(--dps-blue); }
+
+    .zalo-card {
+      background: var(--dps-blue-soft);
+      border: 1px solid var(--dps-blue-border);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .zalo-card h3 {
+      margin: 0 0 3px;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .zalo-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--slate);
+    }
+    .btn-zalo {
+      flex-shrink: 0;
+      text-decoration: none;
+      background: var(--dps-blue);
+      color: #fff;
+      font-weight: 700;
+      font-size: 13.5px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(0, 102, 255, 0.22);
+    }
+    .btn-zalo:hover { background: var(--dps-blue-dark); }
+
+    input[type="text"], select, textarea {
+      width: 100%;
+      padding: 11px 13px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 14px;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--ink);
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--dps-blue);
+      box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.14);
+    }
+
+    .submit-btn {
+      width: 100%;
+      border: none;
+      background: var(--dps-blue);
+      color: #fff;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      padding: 14px;
+      border-radius: 12px;
+      cursor: pointer;
+      margin-top: 4px;
+      box-shadow: 0 6px 18px rgba(0, 102, 255, 0.24);
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+    .submit-btn:hover { background: var(--dps-blue-dark); transform: translateY(-1px); }
+    .submit-btn:disabled { opacity: 0.65; cursor: wait; transform: none; }
+
+    .done-msg {
+      display: none;
+      margin-top: 14px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: var(--success-bg);
+      color: var(--success-text);
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid #a7f3d0;
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 22px;
+      line-height: 1.7;
+    }
+    .footer a {
+      color: var(--dps-blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    @media (max-width: 560px) {
+      .hero { padding: 22px 18px; }
+      .hero h1 { font-size: 22px; }
+      .stats-grid { grid-template-columns: 1fr; gap: 8px; }
+      .product-card { align-items: flex-start; flex-wrap: wrap; }
+      .btn-shopee { width: 100%; text-align: center; }
+      .grid-2 { grid-template-columns: 1fr; }
+      .zalo-card { flex-direction: column; align-items: flex-start; }
+      .btn-zalo { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="https://dps.media/" target="_blank" rel="noopener">
+        <img class="brand-logo" src="https://dps.media/wp-content/uploads/2023/08/dpsmedia.svg" alt="DPS.MEDIA" />
+        <span class="brand-text"><span>×</span></span>
+        <img class="shop-logo" src="https://down-bs-vn.img.susercontent.com/vn-11134216-81ztc-mmgz8xxf6684c2_tn.webp" alt="Áo dài Minh Anh" />
+        <span class="brand-text">Áo dài Minh Anh</span>
+      </a>
+      <span class="nav-pill">Chiến dịch 12/12 &amp; Tết</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="koc-badge" id="koc-pill">Thư mời hợp tác KOC chính thức</div>
+      <h1 id="greeting">Mời bạn đồng hành cùng Áo dài Minh Anh</h1>
+      <p>Trang (team DPS.Media) gửi riêng trang thông tin này để bạn xem nhanh 5 mẫu áo dài Tết chủ lực và chọn mẫu nhận miễn phí kịp sóng <strong>12/12</strong>.</p>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <div class="stat-val">1–2 mẫu</div>
+          <div class="stat-label">Tặng sản phẩm miễn phí</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">15%</div>
+          <div class="stat-label">Hoa hồng Shopee &amp; TikTok</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val">Linh hoạt</div>
+          <div class="stat-label">Hỗ trợ chính sách riêng</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">Quyền lợi hợp tác</h2>
+        <span class="section-sub">Minh bạch &amp; hỗ trợ nhanh</span>
+      </div>
+      <ul class="policy-list">
+        <li><span class="check-icon">✓</span><span><strong>Hình thức:</strong> Freecast + <strong>Tặng miễn phí 1–2 sản phẩm</strong> tự chọn.</span></li>
+        <li><span class="check-icon">✓</span><span><strong>Hoa hồng Affiliate:</strong> <strong>15%</strong> áp dụng trên cả 2 sàn <strong>Shopee &amp; TikTok Shop</strong>.</span></li>
+        <li><span class="check-icon">✓</span><span><strong>KOC lớn / có doanh số tốt:</strong> Có sẵn tab <strong>Chính sách riêng</strong> bên dưới để bạn đề xuất mức cast &amp; điều khoản phù hợp.</span></li>
+        <li><span class="check-icon">✓</span><span><strong>Tiến độ:</strong> Chốt mẫu &amp; size sớm để team DPS lên đơn gửi hàng kịp sóng <strong>12/12</strong>.</span></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">5 mẫu Áo dài Minh Anh đang đẩy</h2>
+        <span class="section-sub">Bấm để xem ảnh &amp; thông số trên Shopee</span>
+      </div>
+      <div id="product-list" class="product-list"></div>
+    </section>
+
+    <section class="card">
+      <div class="section-head">
+        <h2 class="section-title">Phản hồi nhanh cho Trang</h2>
+        <span class="section-sub">Mất khoảng 30 giây</span>
+      </div>
+
+      <div class="tabs">
+        <button type="button" class="tab-btn active" onclick="setAction('accept', this)">Nhận job &amp; chọn mẫu</button>
+        <button type="button" class="tab-btn" onclick="setAction('custom_policy', this)">Chính sách riêng</button>
+        <button type="button" class="tab-btn" onclick="setAction('busy', this)">Hiện đang bận</button>
+      </div>
+
+      <div id="accept-fields">
+        <div class="field">
+          <label>Chọn tối đa 2 mẫu muốn nhận miễn phí: <span id="model-limit-hint" style="color:var(--dps-blue);font-weight:600;">(0/2)</span></label>
+          <div id="model-checks" class="checks"></div>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="size">Size bạn mặc:</label>
+            <select id="size">
+              <option value="S">S</option>
+              <option value="M" selected>M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+              <option value="XXL / Bigsize">XXL / Bigsize</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="phone">SĐT liên hệ / Zalo:</label>
+            <input type="text" id="phone" placeholder="VD: 09xx xxx xxx" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="address">Địa chỉ nhận mẫu:</label>
+          <textarea id="address" rows="2" placeholder="Số nhà, Đường, Phường/Xã, Quận/Huyện, Tỉnh/TP"></textarea>
+        </div>
+      </div>
+
+      <div id="custom-fields" style="display:none;">
+        <div class="field">
+          <label for="custom-format">Hình thức hợp tác đề xuất:</label>
+          <select id="custom-format">
+            <option value="Video Review (TikTok + Shopee)">Video Review (TikTok + Shopee)</option>
+            <option value="Livestream gắn giỏ hàng">Livestream gắn giỏ hàng</option>
+            <option value="Combo Video + Livestream">Combo Video + Livestream</option>
+          </select>
+        </div>
+        <div class="grid-2">
+          <div class="field">
+            <label for="custom-cast">Mức cast đề xuất (VNĐ):</label>
+            <input type="text" id="custom-cast" placeholder="VD: 1.500.000 hoặc Thỏa thuận" />
+          </div>
+          <div class="field">
+            <label for="custom-comm">Hoa hồng mong muốn (%):</label>
+            <input type="text" id="custom-comm" placeholder="VD: 8% hoặc 15%" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="custom-note">Ghi chú / Link rate card hoặc lịch trống:</label>
+          <textarea id="custom-note" rows="3" placeholder="Nhập thêm yêu cầu, mẫu muốn chọn hoặc thời gian bạn có thể lên bài..."></textarea>
+        </div>
+      </div>
+
+      <div id="busy-fields" style="display:none;">
+        <div class="field">
+          <label for="busy-note">Ghi chú cho Trang (tùy chọn):</label>
+          <textarea id="busy-note" rows="3" placeholder="VD: Đợt 12/12 mình kín lịch, hẹn team đợt Tết cuối tháng 12 nhé..."></textarea>
+        </div>
+      </div>
+
+      <div id="social-fields">
+        <div class="field">
+          <label>Kênh mạng xã hội của bạn <span style="font-weight:500;color:var(--muted);">(tùy chọn, không bắt buộc)</span>:</label>
+          <div class="grid-2" style="margin-bottom:10px;">
+            <input type="text" id="social-tiktok" placeholder="Link TikTok (VD: tiktok.com/@...)" />
+            <input type="text" id="social-facebook" placeholder="Link Facebook (VD: fb.com/...)" />
+          </div>
+          <input type="text" id="social-instagram" placeholder="Instagram (VD: @username hoặc link IG)" />
+        </div>
+      </div>
+
+      <button id="submit-btn" class="submit-btn" type="button" onclick="sendReply()">Gửi phản hồi cho Trang (DPS.Media)</button>
+      <div id="done-msg" class="done-msg">Cảm ơn bạn! Trang (team DPS.Media) đã nhận được phản hồi và sẽ liên hệ lại ngay ạ.</div>
+    </section>
+
+    <section class="zalo-card">
+      <div>
+        <h3>Cần trao đổi thêm về dự án?</h3>
+        <p>Liên hệ trực tiếp Zalo: <strong>Hà Trang DPS.MEDIA · 0933506536</strong></p>
+      </div>
+      <a class="btn-zalo" href="https://zalo.me/0933506536" target="_blank" rel="noopener">Nhắn Zalo ngay</a>
+    </section>
+
+    <footer class="footer">
+      <div>Thực hiện bởi <a href="https://dps.media/" target="_blank" rel="noopener">DPS.MEDIA JSC</a> (Digital Marketing từ 2017 · 5.400+ SMEs)</div>
+      <div>Phụ trách booking: <strong>Hà Trang – Team DPS.MEDIA (0933506536)</strong> · Gian hàng: <a href="https://shopee.vn/shop/1372136340" target="_blank" rel="noopener">Áo dài Minh Anh (Shopee)</a></div>
+    </footer>
+  </main>
+
+  <script>
+    // Dán URL Web App (/exec) sau khi bạn Deploy Apps Script ở Google Sheet vào đây:
+    var API_URL = 'https://script.google.com/macros/s/AKfycbzNVF9AWG8dNhX2l5lAR1VMEOMfEd1PAzU3chsehNOvW8y6BdT6y0huSivz5P_mi0Ak/exec';
+
+    var PRODUCTS = [
+      {
+        id: 1,
+        name: 'Áo Dài Gấm Tơ Ánh Kim Tuyết Mai Dáng Suông Tay Loe',
+        desc: 'Thiết kế dáng suông tay loe thanh lịch, mặc lễ Tết & du xuân',
+        price: '319.200₫',
+        sold: '5.061 đã bán',
+        image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-msv6st20kxs747',
+        url: 'https://shopee.vn/product/1372136340/48956786334',
+      },
+      {
+        id: 2,
+        name: 'Áo Dài Gấm Mộc Trà Dáng Suông Phối Nơ Cúc Tết',
+        desc: 'Phối nơ cúc Tết thanh lịch, phù hợp mặc lễ Tết & dự tiệc',
+        price: '',
+        sold: 'Mẫu Tết 2027',
+        image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvphcicc6io1fc',
+        url: 'https://shopee.vn/product/1372136340/50606779084',
+      },
+      {
+        id: 3,
+        name: 'Áo Dài Cách Tân Gấm Sò Điệp Thiết Kế Nơ Chéo Cổ Tròn',
+        desc: 'Gấm sò điệp thiết kế nơ chéo cổ tròn thanh nhã dịp lễ Tết',
+        price: '',
+        sold: 'Mẫu Tết 2027',
+        image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mt7p5jcbb6dcd4',
+        url: 'https://shopee.vn/product/1372136340/52657006204',
+      },
+      {
+        id: 4,
+        name: 'Áo Dài Tết Cách Tân Dáng Suông Xưa Cổ Tròn',
+        desc: 'Phom suông xưa cổ tròn dễ mặc, hợp đi du xuân & chụp ảnh Tết',
+        price: '',
+        sold: 'Mẫu Tết 2027',
+        image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvsqf7nzpf5x79',
+        url: 'https://shopee.vn/product/1372136340/27047107822',
+      },
+      {
+        id: 5,
+        name: 'Áo Dài Gấm Tâm Giao Dáng Suông Tay Loe Cổ Đính Kết Thủ Công',
+        desc: 'Gấm cao cấp cổ đính kết thủ công sang trọng, mặc lễ Tết & dự tiệc',
+        price: '',
+        sold: 'Mẫu Tết 2027',
+        image: 'https://down-vn.img.susercontent.com/file/vn-11134207-81ztc-mvph469gf5ze6f',
+        url: 'https://shopee.vn/product/1372136340/53556729017',
+      },
+    ];
+
+    var qs = new URLSearchParams(window.location.search);
+    var KOC_CODE = qs.get('koc') || 'KOC00';
+    var CHANNEL = qs.get('ch') || 'zalo';
+    var currentAction = 'accept';
+
+    function renderProducts() {
+      var listEl = document.getElementById('product-list');
+      var checksEl = document.getElementById('model-checks');
+      listEl.innerHTML = '';
+      checksEl.innerHTML = '';
+
+      PRODUCTS.forEach(function(p) {
+        var trackedUrl = p.url + '?sub_id1=' + encodeURIComponent(KOC_CODE) + '&sub_id2=' + encodeURIComponent(CHANNEL) + '&sub_id3=d1';
+
+        var card = document.createElement('div');
+        card.className = 'product-card';
+        card.innerHTML =
+          '<img class="product-thumb" src="' + p.image + '" alt="' + p.name + '" loading="lazy" />' +
+          '<div class="product-info">' +
+            '<h3>' + p.id + '. ' + p.name + '</h3>' +
+            '<p>' + p.desc + '</p>' +
+            '<div class="meta-row">' +
+              (p.price ? '<span class="price-badge">' + p.price + '</span>' : '') +
+              (p.sold ? '<span class="sold-badge">' + p.sold + '</span>' : '') +
+            '</div>' +
+          '</div>' +
+          '<a class="btn-shopee" href="' + trackedUrl + '" target="_blank" rel="noopener" onclick="trackClick(' + p.id + ')">Xem Shopee</a>';
+        listEl.appendChild(card);
+
+        var label = document.createElement('label');
+        label.className = 'check-item';
+        label.innerHTML = '<input type="checkbox" name="model" value="Mẫu ' + p.id + '" onchange="enforceMaxModels()" /> <span><strong>Mẫu ' + p.id + ':</strong> ' + p.name + '</span>';
+        checksEl.appendChild(label);
+      });
+    }
+
+    function enforceMaxModels() {
+      var boxes = document.querySelectorAll('input[name="model"]');
+      var checkedCount = 0;
+      boxes.forEach(function(b) { if (b.checked) checkedCount++; });
+      var hint = document.getElementById('model-limit-hint');
+      if (hint) {
+        hint.textContent = checkedCount >= 2 ? '(Đã chọn tối đa 2/2)' : '(' + checkedCount + '/2)';
+      }
+      boxes.forEach(function(b) {
+        var shouldDisable = !b.checked && checkedCount >= 2;
+        b.disabled = shouldDisable;
+        if (b.parentElement) {
+          b.parentElement.classList.toggle('disabled', shouldDisable);
+        }
+      });
+    }
+
+    function initTracking() {
+      if (!API_URL || API_URL.indexOf('http') !== 0) return;
+      fetch(API_URL + '?action=init&koc=' + encodeURIComponent(KOC_CODE) + '&ch=' + encodeURIComponent(CHANNEL))
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          if (data && data.ok && data.kocName && data.kocName !== 'bạn') {
+            var handleText = data.kocHandle ? ' (' + data.kocHandle + ')' : '';
+            document.getElementById('koc-pill').textContent = 'Gửi riêng cho ' + data.kocName + handleText;
+            document.getElementById('greeting').textContent = 'Chào ' + data.kocName + ', mời đồng hành cùng Áo dài Minh Anh';
+          }
+        })
+        .catch(function() {});
+    }
+
+    function setAction(action, btn) {
+      currentAction = action;
+      document.querySelectorAll('.tab-btn').forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      document.getElementById('accept-fields').style.display = action === 'accept' ? 'block' : 'none';
+      document.getElementById('custom-fields').style.display = action === 'custom_policy' ? 'block' : 'none';
+      document.getElementById('busy-fields').style.display = action === 'busy' ? 'block' : 'none';
+      document.getElementById('social-fields').style.display = action === 'busy' ? 'none' : 'block';
+    }
+
+    function trackClick(productId) {
+      if (!API_URL || API_URL.indexOf('http') !== 0) return;
+      fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify({ type: 'click', kocCode: KOC_CODE, channel: CHANNEL, productId: productId }),
+        keepalive: true
+      }).catch(function() {});
+    }
+
+    function sendReply() {
+      var btn = document.getElementById('submit-btn');
+      btn.disabled = true;
+
+      var models = [];
+      document.querySelectorAll('input[name="model"]:checked').forEach(function(el) {
+        models.push(el.value);
+      });
+
+      var phoneVal = document.getElementById('phone').value.trim();
+      var addrVal = document.getElementById('address').value.trim();
+      var fullAddress = [phoneVal, addrVal].filter(Boolean).join(' - ');
+
+      var payload = {
+        kocCode: KOC_CODE,
+        channel: CHANNEL,
+        action: currentAction,
+        models: models,
+        size: document.getElementById('size').value,
+        address: fullAddress,
+        format: document.getElementById('custom-format').value,
+        cast: document.getElementById('custom-cast').value.trim(),
+        commission: document.getElementById('custom-comm').value.trim(),
+        tiktokUrl: document.getElementById('social-tiktok').value.trim(),
+        facebookUrl: document.getElementById('social-facebook').value.trim(),
+        instagram: document.getElementById('social-instagram').value.trim(),
+        note: currentAction === 'custom_policy'
+          ? document.getElementById('custom-note').value.trim()
+          : document.getElementById('busy-note').value.trim()
+      };
+
+      if (!API_URL || API_URL.indexOf('http') !== 0) {
+        btn.disabled = false;
+        alert('Chưa cấu hình API_URL Apps Script trong file index.html.');
+        return;
+      }
+
+      fetch(API_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(payload)
+      })
+        .then(function(r) { return r.json(); })
+        .then(function(res) {
+          if (res && res.ok) {
+            document.getElementById('done-msg').style.display = 'block';
+            btn.style.display = 'none';
+          } else {
+            btn.disabled = false;
+            alert('Có lỗi khi gửi, bạn thử lại giúp Trang nhé: ' + ((res && res.message) || 'Unknown error'));
+          }
+        })
+        .catch(function(err) {
+          btn.disabled = false;
+          alert('Không kết nối được hệ thống, bạn thử lại hoặc nhắn trực tiếp Zalo Trang nhé: ' + err);
+        });
+    }
+
+    renderProducts();
+    initTracking();
+  </script>
+</body>
+</html>
