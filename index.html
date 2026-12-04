@@ -591,7 +591,7 @@
           </div>
         </div>
         <div class="field">
-          <label for="address">Địa chỉ nhận mẫu:</label>
+          <label for="address">Địa chỉ nhận mẫu <span style="font-weight:500;color:var(--muted);">(không bắt buộc điền ngay — có thể giữ suất trước)</span>:</label>
           <textarea id="address" rows="2" placeholder="Số nhà, Đường, Phường/Xã, Quận/Huyện, Tỉnh/TP"></textarea>
         </div>
       </div>
@@ -640,6 +640,7 @@
       </div>
 
       <button id="submit-btn" class="submit-btn" type="button" onclick="sendReply()">Gửi phản hồi cho Trang (DPS.Media)</button>
+      <button type="button" onclick="quickZaloReply()" style="width:100%;margin-top:8px;border:1px solid var(--dps-blue-border);background:var(--dps-blue-soft);color:var(--dps-blue);font-family:inherit;font-size:14px;font-weight:700;padding:11px;border-radius:12px;cursor:pointer;">Hoặc copy lựa chọn &amp; nhắn nhanh qua Zalo Trang</button>
       <div id="done-msg" class="done-msg">Cảm ơn bạn! Trang (team DPS.Media) đã nhận được phản hồi và sẽ liên hệ lại ngay ạ.</div>
     </section>
 
@@ -794,6 +795,25 @@
         body: JSON.stringify({ type: 'click', kocCode: KOC_CODE, channel: CHANNEL, productId: productId }),
         keepalive: true
       }).catch(function() {});
+    }
+
+    function quickZaloReply() {
+      var models = [];
+      document.querySelectorAll('input[name="model"]:checked').forEach(function(el) { models.push(el.value); });
+      var sizeVal = document.getElementById('size').value;
+      var msg = 'Chào Trang (DPS.Media), mình (' + KOC_CODE + ') ';
+      if (currentAction === 'accept') {
+        msg += 'nhận job Áo dài Minh Anh: ' + (models.length ? models.join(', ') : 'đang xem mẫu') + ' - Size ' + sizeVal + '.';
+      } else if (currentAction === 'custom_policy') {
+        var castV = document.getElementById('custom-cast').value.trim();
+        msg += 'muốn trao đổi chính sách riêng (' + document.getElementById('custom-format').value + (castV ? ', cast: ' + castV : '') + ').';
+      } else {
+        msg += 'hiện đợt 12/12 đang bận, hẹn team đợt sau nhé.';
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).catch(function() {});
+      }
+      window.open('https://zalo.me/0933506536', '_blank', 'noopener');
     }
 
     function sendReply() {
